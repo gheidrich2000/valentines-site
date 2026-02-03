@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const noButton = document.getElementById("no-button");
 
 
-    let partnerName = "mj ♡"; // Replace with dynamic value
+    let partnerName = "Marcus"; // Replace with dynamic value
     let noClickCount = 0; // Counter for No button clicks
 
     // Function to create typewriter effect
